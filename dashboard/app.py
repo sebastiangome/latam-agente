@@ -100,7 +100,12 @@ def encabezado(sub, chips=""):
 # ------------------------------------------------------------------ datos y filtros
 with st.sidebar:
     st.markdown("### Filtros")
-    directorio = st.text_input("Carpeta de logs", str(DIR_LOGS))
+    RAIZ = DIR_LOGS.parent
+    carpetas = sorted(d.name for d in RAIZ.iterdir() if d.is_dir() and d.name.startswith("logs"))
+    etiqueta = {"logs": "logs · EP3 (antes de las mejoras)", "logs_eft": "logs_eft · versión final"}
+    elegida = st.selectbox("Ejecución", carpetas or ["logs"], index=(carpetas.index("logs_eft") if "logs_eft" in carpetas else 0),
+                           format_func=lambda c: etiqueta.get(c, c))
+    directorio = str(RAIZ / elegida)
 turnos, eventos, log_txt = cargar(directorio)
 
 if turnos.empty:
@@ -138,7 +143,7 @@ with st.sidebar:
     st.caption(f"**{len(turnos)}** turnos · **{len(ev)}** eventos  \n"
                f"Ejecución: {fechas.min():%d-%m-%Y %H:%M} → {fechas.max():%H:%M}")
 
-encabezado("Batería de pruebas del agente (ISY0101 · EP3): calidad, latencia, recursos y errores",
+encabezado("Batería de pruebas del agente (ISY0101): calidad, latencia, recursos y errores",
            f"<span>Modelo: {modelo}</span><span>{turnos['caso'].nunique()} casos × {turnos['rep'].nunique()} rep.</span>"
            f"<span>{fechas.min():%d-%m-%Y}</span>")
 

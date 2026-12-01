@@ -1,4 +1,4 @@
-# Agente de Cuenta LATAM Airlines (ISY0101) — EP2 Agente Funcional · EP3 Observabilidad
+# Agente de Cuenta LATAM Airlines (ISY0101) — Proyecto final (EP1 · EP2 · EP3 · EFT)
 
 **Evaluación Parcial N°2 — Desarrollo de un Agente Funcional | Ingeniería de Soluciones con IA (ISY0101), Duoc UC**
 
@@ -7,6 +7,32 @@
 [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sebastiangome/latam-agente/blob/main/EP2_Agente_LATAM.ipynb)
 
 Continuación del EP1 ([`LATAM_RAG_Agent.ipynb`](LATAM_RAG_Agent.ipynb)). El chatbot RAG que respondía consultas de pasajeros sobre **cambios de vuelo, equipaje y Millas LATAM Pass** pasa a ser un **agente** que consulta, razona, escribe, recuerda y planifica la atención de post-venta.
+
+## EFT — Versión final
+
+[![Abrir EFT en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sebastiangome/latam-agente/blob/main/EFT_Agente_LATAM_Final.ipynb)
+
+**Evaluación Final Transversal.** `EFT_Agente_LATAM_Final.ipynb` integra todo el proyecto en un notebook y aplica las mejoras que propuso el análisis de observabilidad del EP3. Las mejoras se agregan como *middleware* de LangChain: el agente y sus herramientas no cambian.
+
+| Hallazgo del EP3 | Mejora en la versión final |
+|---|---|
+| 98 % del tiempo en el LLM, 93 respuestas 429, latencia ligada a los tokens | **Pasos deterministas:** con un código de reserva, `consultar_reserva` y `recordar_historial` se ejecutan sin llamar al LLM |
+| C06 respondió sin verificar la reserva | La verificación pasa a ser obligatoria (misma mejora) |
+| C02 inventó "10 kg" | **Validar cifras:** si la respuesta trae kg, piezas, montos o % que no están en las herramientas, se pide una reescritura |
+| Conversaciones largas reenvían todo el historial | **Recortar historial:** el modelo recibe los dos últimos turnos |
+
+| Módulo | Contenido |
+|---|---|
+| 1–6 | Agente del EP2 (RAG del EP1, herramientas, memoria, planificación) |
+| 7 | Mejoras + 7 pruebas sin LLM |
+| 8–9 | Instrumentación y la misma batería del EP3 (logs en `logs_eft/`) |
+| 10 | Métricas y **comparación antes/después** con `logs/` (EP3) |
+| 11 | Descarga `logs_eft.zip` |
+| 12 | Demo en vivo para la defensa |
+
+El dashboard permite elegir la ejecución en la barra lateral: `logs` (EP3) o `logs_eft` (versión final).
+
+---
 
 ## EP3 — Observabilidad
 
@@ -126,8 +152,10 @@ latam-agente/
 ├── LATAM_RAG_Agent.ipynb            # EP1: pipeline RAG
 ├── EP2_Agente_LATAM.ipynb           # EP2: agente funcional
 ├── EP3_Observabilidad_LATAM.ipynb   # EP3: instrumentación, batería de pruebas y métricas
+├── EFT_Agente_LATAM_Final.ipynb     # EFT: versión final con mejoras y comparación
 ├── dashboard/app.py                 # EP3: dashboard Streamlit
 ├── logs/                            # EP3: logs de la ejecución real (desde Colab)
+├── logs_eft/                        # EFT: logs de la versión final (desde Colab)
 ├── requirements.txt · .env.example · .gitignore
 └── README.md
 ```
