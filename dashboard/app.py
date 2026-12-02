@@ -114,7 +114,7 @@ if turnos.empty:
             "descarga `logs.zip` y descomprímelo en la carpeta `logs/` del repositorio.")
     st.stop()
 
-turnos = turnos[turnos["previa"] != True].copy()   # la consulta previa del caso de memoria no se evalúa
+turnos = turnos[(turnos["previa"] != True) & (turnos["caso"] != "DEMO")].copy()   # sin la consulta previa del caso de memoria ni los turnos de la demo en vivo
 turnos[["ok_plan", "ok_decision"]] = turnos[["ok_plan", "ok_decision"]].fillna(False).astype(bool)
 turnos["herramientas"] = turnos["herramientas"].apply(lambda h: h if isinstance(h, list) else [])
 

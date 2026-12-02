@@ -323,3 +323,20 @@
 {"ts": "2026-12-02T00:11:10.887", "turno_id": "C10-r2-07926f", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 12.446, "tokens_in": 1430, "tokens_out": 492, "decision": "respuesta_final"}
 {"ts": "2026-12-02T00:11:10.891", "turno_id": "C10-r2-07926f", "tipo": "mejora", "nombre": "paso_determinista", "detalle": "consultar_reserva"}
 {"ts": "2026-12-02T00:11:10.891", "turno_id": "C10-r2-07926f", "tipo": "mejora", "nombre": "paso_determinista", "detalle": "recordar_historial"}
+{"ts": "2026-12-02T00:12:25.978", "turno_id": "DEMO-r0-2a78f5", "tipo": "herramienta", "nombre": "consultar_reserva", "alias": false, "latencia_s": 0.001}
+{"ts": "2026-12-02T00:12:26.689", "turno_id": "DEMO-r0-2a78f5", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:12:26.692", "turno_id": "DEMO-r0-2a78f5", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 0.71, "tokens_in": 835, "tokens_out": 236, "decision": "respuesta_final"}
+{"ts": "2026-12-02T00:12:26.697", "turno_id": "DEMO-r0-2a78f5", "tipo": "mejora", "nombre": "paso_determinista", "detalle": "consultar_reserva"}
+{"ts": "2026-12-02T00:12:37.493", "turno_id": "DEMO-r0-5994c4", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:12:37.495", "turno_id": "DEMO-r0-5994c4", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 0.554, "tokens_in": 942, "tokens_out": 156, "decision": "registrar_caso"}
+{"ts": "2026-12-02T00:12:37.510", "turno_id": "DEMO-r0-5994c4", "tipo": "herramienta", "nombre": "registrar_caso", "alias": false, "latencia_s": 0.013}
+{"ts": "2026-12-02T00:12:37.955", "turno_id": "DEMO-r0-5994c4", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:12:37.957", "turno_id": "DEMO-r0-5994c4", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 0.442, "tokens_in": 1025, "tokens_out": 112, "decision": "respuesta_final"}
+{"ts": "2026-12-02T00:12:46.976", "turno_id": "DEMO-r0-48ca1f", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:12:46.977", "turno_id": "DEMO-r0-48ca1f", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 0.452, "tokens_in": 993, "tokens_out": 112, "decision": "registrar_caso"}
+{"ts": "2026-12-02T00:12:46.991", "turno_id": "DEMO-r0-48ca1f", "tipo": "herramienta", "nombre": "registrar_caso", "alias": false, "latencia_s": 0.011}
+{"ts": "2026-12-02T00:12:47.422", "turno_id": "DEMO-r0-48ca1f", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:12:47.424", "turno_id": "DEMO-r0-48ca1f", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 0.429, "tokens_in": 1078, "tokens_out": 110, "decision": "respuesta_final"}
+{"ts": "2026-12-02T00:12:47.426", "turno_id": "DEMO-r0-48ca1f", "tipo": "mejora", "nombre": "historial_recortado", "detalle": "4"}
+{"ts": "2026-12-02T00:12:47.426", "turno_id": "DEMO-r0-48ca1f", "tipo": "mejora", "nombre": "historial_recortado", "detalle": "4"}
+{"ts": "2026-12-02T00:29:45.054", "turno_id": null, "tipo": "http", "nombre": "api.groq.com", "estado": 200}

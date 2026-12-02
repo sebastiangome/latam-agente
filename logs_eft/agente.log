@@ -264,3 +264,290 @@
 2026-12-02 00:10:58,567 WARNING turno=C10-r2-07926f HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
 2026-12-02 00:11:10,888 INFO turno=C10-r2-07926f LLM 12.45s in=1430 out=492 -> respuesta_final
 2026-12-02 00:11:11,364 INFO turno=C10-r2-07926f FIN 18.586s herramientas=['consultar_reserva', 'recordar_historial', 'buscar_politicas'] error=None
+2026-12-02 00:12:25,969 INFO turno=DEMO-r0-2a78f5 INICIO caso=DEMO rep=0 consulta='Mi reserva es ZZZ999'
+2026-12-02 00:12:25,978 INFO turno=DEMO-r0-2a78f5 TOOL consultar_reserva 0.001s
+2026-12-02 00:12:26,692 INFO turno=DEMO-r0-2a78f5 LLM 0.71s in=835 out=236 -> respuesta_final
+2026-12-02 00:12:26,698 INFO turno=DEMO-r0-2a78f5 FIN 0.728s herramientas=['consultar_reserva'] error=None
+2026-12-02 00:12:36,936 INFO turno=DEMO-r0-5994c4 INICIO caso=DEMO rep=0 consulta='¿Puedo viajar con mi perro?'
+2026-12-02 00:12:37,495 INFO turno=DEMO-r0-5994c4 LLM 0.55s in=942 out=156 -> registrar_caso
+2026-12-02 00:12:37,510 INFO turno=DEMO-r0-5994c4 TOOL registrar_caso 0.013s
+2026-12-02 00:12:37,957 INFO turno=DEMO-r0-5994c4 LLM 0.44s in=1025 out=112 -> respuesta_final
+2026-12-02 00:12:37,959 INFO turno=DEMO-r0-5994c4 FIN 1.023s herramientas=['registrar_caso'] error=None
+2026-12-02 00:12:46,520 INFO turno=DEMO-r0-48ca1f INICIO caso=DEMO rep=0 consulta='puedo viajar con mi perro'
+2026-12-02 00:12:46,978 INFO turno=DEMO-r0-48ca1f LLM 0.45s in=993 out=112 -> registrar_caso
+2026-12-02 00:12:46,991 INFO turno=DEMO-r0-48ca1f TOOL registrar_caso 0.011s
+2026-12-02 00:12:47,424 INFO turno=DEMO-r0-48ca1f LLM 0.43s in=1078 out=110 -> respuesta_final
+2026-12-02 00:12:47,426 INFO turno=DEMO-r0-48ca1f FIN 0.906s herramientas=['registrar_caso'] error=None
+2026-12-02 00:29:47,853 INFO turno=N01-r1-14a8b0 INICIO caso=N01 rep=1 consulta='Viajo con la reserva DKZ656, ¿cuántas maletas incluye mi pasaje?'
+2026-12-02 00:29:48,265 INFO turno=N01-r1-14a8b0 LLM 0.40s in=802 out=84 -> consultar_reserva
+2026-12-02 00:29:48,283 INFO turno=N01-r1-14a8b0 TOOL consultar_reserva 0.003s
+2026-12-02 00:29:48,702 INFO turno=N01-r1-14a8b0 LLM 0.41s in=895 out=88 -> buscar_politicas
+2026-12-02 00:29:49,055 INFO turno=N01-r1-14a8b0 TOOL buscar_politicas 0.349s
+2026-12-02 00:29:50,099 INFO turno=N01-r1-14a8b0 LLM 1.03s in=1095 out=286 -> respuesta_final
+2026-12-02 00:29:50,435 INFO turno=N01-r1-14a8b0 FIN 2.582s herramientas=['consultar_reserva', 'buscar_politicas'] error=None
+2026-12-02 00:29:52,451 INFO turno=N01-r1-9f42f7 INICIO caso=N01 rep=1 consulta='Viajo con la reserva DKZ656, ¿cuántas maletas incluye mi pasaje?'
+2026-12-02 00:29:52,479 INFO turno=N01-r1-9f42f7 TOOL consultar_reserva 0.001s
+2026-12-02 00:29:52,502 INFO turno=N01-r1-9f42f7 TOOL recordar_historial 0.004s
+2026-12-02 00:29:53,035 INFO turno=N01-r1-9f42f7 LLM 0.52s in=969 out=93 -> buscar_politicas
+2026-12-02 00:29:53,353 INFO turno=N01-r1-9f42f7 TOOL buscar_politicas 0.313s
+2026-12-02 00:29:54,256 INFO turno=N01-r1-9f42f7 LLM 0.89s in=1170 out=332 -> respuesta_final
+2026-12-02 00:29:54,634 INFO turno=N01-r1-9f42f7 FIN 2.182s herramientas=['consultar_reserva', 'recordar_historial', 'buscar_politicas'] error=None
+2026-12-02 00:29:56,653 INFO turno=N02-r1-ee2a36 INICIO caso=N02 rep=1 consulta='tengo el codigo bfg021 que equipaje me toca'
+2026-12-02 00:29:57,002 INFO turno=N02-r1-ee2a36 LLM 0.33s in=794 out=62 -> consultar_reserva
+2026-12-02 00:29:57,011 INFO turno=N02-r1-ee2a36 TOOL consultar_reserva 0.001s
+2026-12-02 00:29:57,373 INFO turno=N02-r1-ee2a36 LLM 0.36s in=888 out=76 -> recordar_historial
+2026-12-02 00:29:57,377 INFO turno=N02-r1-ee2a36 TOOL recordar_historial 0.001s
+2026-12-02 00:29:57,776 INFO turno=N02-r1-ee2a36 LLM 0.39s in=944 out=83 -> buscar_politicas
+2026-12-02 00:29:58,131 INFO turno=N02-r1-ee2a36 TOOL buscar_politicas 0.332s
+2026-12-02 00:29:59,217 INFO turno=N02-r1-ee2a36 LLM 1.07s in=1144 out=367 -> respuesta_final
+2026-12-02 00:29:59,531 INFO turno=N02-r1-ee2a36 FIN 2.878s herramientas=['consultar_reserva', 'recordar_historial', 'buscar_politicas'] error=None
+2026-12-02 00:30:01,544 INFO turno=N02-r1-4ff1f4 INICIO caso=N02 rep=1 consulta='tengo el codigo bfg021 que equipaje me toca'
+2026-12-02 00:30:01,551 INFO turno=N02-r1-4ff1f4 TOOL consultar_reserva 0.001s
+2026-12-02 00:30:01,556 INFO turno=N02-r1-4ff1f4 TOOL recordar_historial 0.001s
+2026-12-02 00:30:02,162 INFO turno=N02-r1-4ff1f4 LLM 0.60s in=954 out=75 -> buscar_politicas
+2026-12-02 00:30:02,464 INFO turno=N02-r1-4ff1f4 TOOL buscar_politicas 0.299s
+2026-12-02 00:30:04,537 INFO turno=N02-r1-4ff1f4 LLM 2.07s in=1150 out=516 -> respuesta_final
+2026-12-02 00:30:04,856 INFO turno=N02-r1-4ff1f4 FIN 3.312s herramientas=['consultar_reserva', 'recordar_historial', 'buscar_politicas'] error=None
+2026-12-02 00:30:06,870 INFO turno=N03-r1-3abcbe INICIO caso=N03 rep=1 consulta='LATAM me adelantó el vuelo 20 min, reserva VKB957, ¿qué opciones tengo?'
+2026-12-02 00:30:07,313 INFO turno=N03-r1-3abcbe LLM 0.44s in=825 out=103 -> consultar_reserva
+2026-12-02 00:30:07,316 INFO turno=N03-r1-3abcbe TOOL consultar_reserva 0.001s
+2026-12-02 00:30:07,760 INFO turno=N03-r1-3abcbe LLM 0.44s in=919 out=96 -> recordar_historial
+2026-12-02 00:30:07,764 INFO turno=N03-r1-3abcbe TOOL recordar_historial 0.001s
+2026-12-02 00:30:08,979 INFO turno=N03-r1-3abcbe LLM 1.21s in=994 out=101 -> buscar_politicas
+2026-12-02 00:30:09,297 INFO turno=N03-r1-3abcbe TOOL buscar_politicas 0.315s
+2026-12-02 00:30:09,430 WARNING turno=N03-r1-3abcbe HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:30:09,430 WARNING turno=N03-r1-3abcbe HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:30:15,837 INFO turno=N03-r1-3abcbe LLM 6.54s in=1303 out=364 -> respuesta_final
+2026-12-02 00:30:16,166 INFO turno=N03-r1-3abcbe FIN 9.296s herramientas=['consultar_reserva', 'recordar_historial', 'buscar_politicas'] error=None
+2026-12-02 00:30:18,178 INFO turno=N03-r1-016e9b INICIO caso=N03 rep=1 consulta='LATAM me adelantó el vuelo 20 min, reserva VKB957, ¿qué opciones tengo?'
+2026-12-02 00:30:18,185 INFO turno=N03-r1-016e9b TOOL consultar_reserva 0.001s
+2026-12-02 00:30:18,190 INFO turno=N03-r1-016e9b TOOL recordar_historial 0.001s
+2026-12-02 00:30:18,321 WARNING turno=N03-r1-016e9b HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:30:18,321 WARNING turno=N03-r1-016e9b HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:30:24,767 INFO turno=N03-r1-016e9b LLM 6.57s in=994 out=102 -> buscar_politicas
+2026-12-02 00:30:25,101 INFO turno=N03-r1-016e9b TOOL buscar_politicas 0.331s
+2026-12-02 00:30:25,235 WARNING turno=N03-r1-016e9b HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:30:25,235 WARNING turno=N03-r1-016e9b HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:30:33,744 INFO turno=N03-r1-016e9b LLM 8.64s in=1303 out=131 -> evalua_vuelo_adelantado
+2026-12-02 00:30:33,748 INFO turno=N03-r1-016e9b TOOL evaluar_vuelo_adelantado 0.000s
+2026-12-02 00:30:33,748 WARNING turno=N03-r1-016e9b TOOL evalua_vuelo_adelantado 0.001s (alias: el modelo escribió mal el nombre)
+2026-12-02 00:30:33,874 WARNING turno=N03-r1-016e9b HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:30:33,874 WARNING turno=N03-r1-016e9b HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:30:38,011 WARNING turno=N03-r1-016e9b HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:30:38,011 WARNING turno=N03-r1-016e9b HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:30:39,719 INFO turno=N03-r1-016e9b LLM 5.97s in=1452 out=107 -> registrar_caso
+2026-12-02 00:30:39,733 INFO turno=N03-r1-016e9b TOOL registrar_caso 0.011s
+2026-12-02 00:30:39,864 WARNING turno=N03-r1-016e9b HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:30:39,864 WARNING turno=N03-r1-016e9b HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:30:51,024 WARNING turno=N03-r1-016e9b HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:30:51,024 WARNING turno=N03-r1-016e9b HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:30:53,396 INFO turno=N03-r1-016e9b LLM 13.66s in=1562 out=540 -> respuesta_final
+2026-12-02 00:30:53,729 INFO turno=N03-r1-016e9b FIN 35.551s herramientas=['consultar_reserva', 'recordar_historial', 'buscar_politicas', 'evaluar_vuelo_adelantado', 'registrar_caso'] error=None
+2026-12-02 00:30:55,741 INFO turno=N04-r1-0b343c INICIO caso=N04 rep=1 consulta='Reserva LQJ914: adelantaron mi vuelo 15 minutos, ¿me lo cambian gratis?'
+2026-12-02 00:30:55,869 WARNING turno=N04-r1-0b343c HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:30:55,869 WARNING turno=N04-r1-0b343c HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:31:02,676 INFO turno=N04-r1-0b343c LLM 6.93s in=827 out=103 -> consultar_reserva
+2026-12-02 00:31:02,680 INFO turno=N04-r1-0b343c TOOL consultar_reserva 0.001s
+2026-12-02 00:31:02,822 WARNING turno=N04-r1-0b343c HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:31:02,823 WARNING turno=N04-r1-0b343c HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:31:07,230 INFO turno=N04-r1-0b343c LLM 4.55s in=923 out=91 -> recordar_historial
+2026-12-02 00:31:07,235 INFO turno=N04-r1-0b343c TOOL recordar_historial 0.001s
+2026-12-02 00:31:07,488 WARNING turno=N04-r1-0b343c HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:31:07,489 WARNING turno=N04-r1-0b343c HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:31:12,886 INFO turno=N04-r1-0b343c LLM 5.65s in=994 out=92 -> buscar_politicas
+2026-12-02 00:31:13,216 INFO turno=N04-r1-0b343c TOOL buscar_politicas 0.326s
+2026-12-02 00:31:13,345 WARNING turno=N04-r1-0b343c HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:31:13,345 WARNING turno=N04-r1-0b343c HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:31:18,919 INFO turno=N04-r1-0b343c LLM 5.70s in=1291 out=155 -> evalua_vuelo_adelantado
+2026-12-02 00:31:18,923 INFO turno=N04-r1-0b343c TOOL evaluar_vuelo_adelantado 0.000s
+2026-12-02 00:31:18,923 WARNING turno=N04-r1-0b343c TOOL evalua_vuelo_adelantado 0.002s (alias: el modelo escribió mal el nombre)
+2026-12-02 00:31:19,055 WARNING turno=N04-r1-0b343c HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:31:19,055 WARNING turno=N04-r1-0b343c HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:31:29,351 INFO turno=N04-r1-0b343c LLM 10.43s in=1407 out=367 -> respuesta_final
+2026-12-02 00:31:29,675 INFO turno=N04-r1-0b343c FIN 33.933s herramientas=['consultar_reserva', 'recordar_historial', 'buscar_politicas', 'evaluar_vuelo_adelantado'] error=None
+2026-12-02 00:31:31,687 INFO turno=N04-r1-d9bc17 INICIO caso=N04 rep=1 consulta='Reserva LQJ914: adelantaron mi vuelo 15 minutos, ¿me lo cambian gratis?'
+2026-12-02 00:31:31,694 INFO turno=N04-r1-d9bc17 TOOL consultar_reserva 0.001s
+2026-12-02 00:31:31,700 INFO turno=N04-r1-d9bc17 TOOL recordar_historial 0.001s
+2026-12-02 00:31:31,826 WARNING turno=N04-r1-d9bc17 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:31:31,826 WARNING turno=N04-r1-d9bc17 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:31:38,272 INFO turno=N04-r1-d9bc17 LLM 6.57s in=999 out=92 -> buscar_politicas
+2026-12-02 00:31:38,599 INFO turno=N04-r1-d9bc17 TOOL buscar_politicas 0.325s
+2026-12-02 00:31:38,728 WARNING turno=N04-r1-d9bc17 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:31:38,728 WARNING turno=N04-r1-d9bc17 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:31:44,879 WARNING turno=N04-r1-d9bc17 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:31:44,879 WARNING turno=N04-r1-d9bc17 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:31:47,352 INFO turno=N04-r1-d9bc17 LLM 8.75s in=1296 out=131 -> evalua_vuelo_adelantado
+2026-12-02 00:31:47,356 INFO turno=N04-r1-d9bc17 TOOL evaluar_vuelo_adelantado 0.000s
+2026-12-02 00:31:47,356 WARNING turno=N04-r1-d9bc17 TOOL evalua_vuelo_adelantado 0.002s (alias: el modelo escribió mal el nombre)
+2026-12-02 00:31:47,487 WARNING turno=N04-r1-d9bc17 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:31:47,487 WARNING turno=N04-r1-d9bc17 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:31:52,532 INFO turno=N04-r1-d9bc17 LLM 5.17s in=1412 out=399 -> respuesta_final
+2026-12-02 00:31:52,871 INFO turno=N04-r1-d9bc17 FIN 21.184s herramientas=['consultar_reserva', 'recordar_historial', 'buscar_politicas', 'evaluar_vuelo_adelantado'] error=None
+2026-12-02 00:31:54,885 INFO turno=N05-r1-75f637 INICIO caso=N05 rep=1 consulta='Reserva GWL257, ¿cómo acumulo más millas LATAM Pass?'
+2026-12-02 00:31:55,278 INFO turno=N05-r1-75f637 LLM 0.39s in=798 out=88 -> consultar_reserva
+2026-12-02 00:31:55,281 INFO turno=N05-r1-75f637 TOOL consultar_reserva 0.001s
+2026-12-02 00:31:55,407 WARNING turno=N05-r1-75f637 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:31:55,407 WARNING turno=N05-r1-75f637 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:31:56,526 WARNING turno=N05-r1-75f637 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:31:56,527 WARNING turno=N05-r1-75f637 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:31:57,886 INFO turno=N05-r1-75f637 LLM 2.60s in=892 out=74 -> recordar_historial
+2026-12-02 00:31:57,890 INFO turno=N05-r1-75f637 TOOL recordar_historial 0.001s
+2026-12-02 00:31:58,011 WARNING turno=N05-r1-75f637 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:31:58,011 WARNING turno=N05-r1-75f637 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:32:02,363 INFO turno=N05-r1-75f637 LLM 4.47s in=957 out=82 -> buscar_politicas
+2026-12-02 00:32:02,678 INFO turno=N05-r1-75f637 TOOL buscar_politicas 0.312s
+2026-12-02 00:32:02,806 WARNING turno=N05-r1-75f637 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:32:02,806 WARNING turno=N05-r1-75f637 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:32:08,851 INFO turno=N05-r1-75f637 LLM 6.17s in=1211 out=411 -> respuesta_final
+2026-12-02 00:32:09,185 INFO turno=N05-r1-75f637 FIN 14.3s herramientas=['consultar_reserva', 'recordar_historial', 'buscar_politicas'] error=None
+2026-12-02 00:32:11,197 INFO turno=N05-r1-849b33 INICIO caso=N05 rep=1 consulta='Reserva GWL257, ¿cómo acumulo más millas LATAM Pass?'
+2026-12-02 00:32:11,204 INFO turno=N05-r1-849b33 TOOL consultar_reserva 0.001s
+2026-12-02 00:32:11,209 INFO turno=N05-r1-849b33 TOOL recordar_historial 0.001s
+2026-12-02 00:32:11,334 WARNING turno=N05-r1-849b33 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:32:11,334 WARNING turno=N05-r1-849b33 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:32:14,582 WARNING turno=N05-r1-849b33 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:32:14,582 WARNING turno=N05-r1-849b33 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:32:15,956 INFO turno=N05-r1-849b33 LLM 4.74s in=962 out=80 -> buscar_politicas
+2026-12-02 00:32:16,271 INFO turno=N05-r1-849b33 TOOL buscar_politicas 0.312s
+2026-12-02 00:32:16,406 WARNING turno=N05-r1-849b33 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:32:16,406 WARNING turno=N05-r1-849b33 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:32:21,549 WARNING turno=N05-r1-849b33 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:32:21,549 WARNING turno=N05-r1-849b33 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:32:25,073 INFO turno=N05-r1-849b33 LLM 8.80s in=1215 out=389 -> respuesta_final
+2026-12-02 00:32:25,408 INFO turno=N05-r1-849b33 FIN 14.211s herramientas=['consultar_reserva', 'recordar_historial', 'buscar_politicas'] error=None
+2026-12-02 00:32:27,422 INFO turno=N06-r1-1c4e19 INICIO caso=N06 rep=1 consulta='Mi codigo es KLM404, ¿cuánto equipaje llevo?'
+2026-12-02 00:32:27,804 INFO turno=N06-r1-1c4e19 LLM 0.38s in=796 out=88 -> consultar_reserva
+2026-12-02 00:32:27,807 INFO turno=N06-r1-1c4e19 TOOL consultar_reserva 0.001s
+2026-12-02 00:32:27,938 WARNING turno=N06-r1-1c4e19 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:32:27,938 WARNING turno=N06-r1-1c4e19 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:32:31,426 INFO turno=N06-r1-1c4e19 LLM 3.62s in=861 out=138 -> respuesta_final
+2026-12-02 00:32:31,428 INFO turno=N06-r1-1c4e19 FIN 4.006s herramientas=['consultar_reserva'] error=None
+2026-12-02 00:32:33,439 INFO turno=N06-r1-05bc94 INICIO caso=N06 rep=1 consulta='Mi codigo es KLM404, ¿cuánto equipaje llevo?'
+2026-12-02 00:32:33,447 INFO turno=N06-r1-05bc94 TOOL consultar_reserva 0.001s
+2026-12-02 00:32:33,567 WARNING turno=N06-r1-05bc94 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:32:33,568 WARNING turno=N06-r1-05bc94 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:32:37,003 INFO turno=N06-r1-05bc94 LLM 3.55s in=861 out=112 -> respuesta_final
+2026-12-02 00:32:37,006 INFO turno=N06-r1-05bc94 FIN 3.566s herramientas=['consultar_reserva'] error=None
+2026-12-02 00:32:39,025 INFO turno=N07-r1-a9224c INICIO caso=N07 rep=1 consulta='¿Venden comida a bordo en los vuelos a Lima?'
+2026-12-02 00:32:39,157 WARNING turno=N07-r1-a9224c HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:32:39,157 WARNING turno=N07-r1-a9224c HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:32:43,768 INFO turno=N07-r1-a9224c LLM 4.74s in=790 out=197 -> registrar_caso
+2026-12-02 00:32:43,785 INFO turno=N07-r1-a9224c TOOL registrar_caso 0.014s
+2026-12-02 00:32:43,917 WARNING turno=N07-r1-a9224c HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:32:43,917 WARNING turno=N07-r1-a9224c HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:32:50,578 INFO turno=N07-r1-a9224c LLM 6.79s in=874 out=178 -> respuesta_final
+2026-12-02 00:32:50,580 INFO turno=N07-r1-a9224c FIN 11.554s herramientas=['registrar_caso'] error=None
+2026-12-02 00:32:52,593 INFO turno=N07-r1-e9fb75 INICIO caso=N07 rep=1 consulta='¿Venden comida a bordo en los vuelos a Lima?'
+2026-12-02 00:32:52,723 WARNING turno=N07-r1-e9fb75 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:32:52,723 WARNING turno=N07-r1-e9fb75 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:32:56,377 INFO turno=N07-r1-e9fb75 LLM 3.78s in=1558 out=226 -> registrar_caso
+2026-12-02 00:32:56,394 INFO turno=N07-r1-e9fb75 TOOL registrar_caso 0.013s
+2026-12-02 00:32:56,535 WARNING turno=N07-r1-e9fb75 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:32:56,535 WARNING turno=N07-r1-e9fb75 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:33:03,484 INFO turno=N07-r1-e9fb75 LLM 7.09s in=880 out=178 -> respuesta_final
+2026-12-02 00:33:03,486 INFO turno=N07-r1-e9fb75 FIN 10.892s herramientas=['registrar_caso'] error=None
+2026-12-02 00:33:05,499 INFO turno=N08-r1-af70dd INICIO caso=N08 rep=1 consulta='Quiero modificar la fecha de mi pasaje, ¿se puede?'
+2026-12-02 00:33:05,625 WARNING turno=N08-r1-af70dd HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:33:05,626 WARNING turno=N08-r1-af70dd HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:33:11,197 INFO turno=N08-r1-af70dd LLM 5.69s in=794 out=109 -> buscar_politicas
+2026-12-02 00:33:11,517 INFO turno=N08-r1-af70dd TOOL buscar_politicas 0.318s
+2026-12-02 00:33:11,640 WARNING turno=N08-r1-af70dd HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:33:11,641 WARNING turno=N08-r1-af70dd HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:33:20,646 INFO turno=N08-r1-af70dd LLM 9.13s in=1087 out=377 -> respuesta_final
+2026-12-02 00:33:20,649 INFO turno=N08-r1-af70dd FIN 15.15s herramientas=['buscar_politicas'] error=None
+2026-12-02 00:33:22,662 INFO turno=N08-r1-f77a8d INICIO caso=N08 rep=1 consulta='Quiero modificar la fecha de mi pasaje, ¿se puede?'
+2026-12-02 00:33:23,069 INFO turno=N08-r1-f77a8d LLM 0.40s in=1562 out=103 -> buscar_politicas
+2026-12-02 00:33:23,901 INFO turno=N08-r1-f77a8d TOOL buscar_politicas 0.829s
+2026-12-02 00:33:24,036 WARNING turno=N08-r1-f77a8d HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:33:24,036 WARNING turno=N08-r1-f77a8d HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:33:31,179 WARNING turno=N08-r1-f77a8d HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:33:31,179 WARNING turno=N08-r1-f77a8d HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:33:33,435 INFO turno=N08-r1-f77a8d LLM 9.53s in=1087 out=472 -> respuesta_final
+2026-12-02 00:33:33,439 INFO turno=N08-r1-f77a8d FIN 10.776s herramientas=['buscar_politicas'] error=None
+2026-12-02 00:33:35,450 INFO turno=N09-r1-a564c1 INICIO caso=N09 rep=1 consulta='Reserva HZP570: adelantaron el vuelo 45 minutos y quiero saber mi equipaje'
+2026-12-02 00:33:36,095 INFO turno=N09-r1-a564c1 LLM 0.64s in=841 out=138 -> consultar_reserva
+2026-12-02 00:33:36,099 INFO turno=N09-r1-a564c1 TOOL consultar_reserva 0.001s
+2026-12-02 00:33:36,231 WARNING turno=N09-r1-a564c1 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:33:36,231 WARNING turno=N09-r1-a564c1 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:33:43,396 WARNING turno=N09-r1-a564c1 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:33:43,396 WARNING turno=N09-r1-a564c1 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:33:44,814 INFO turno=N09-r1-a564c1 LLM 8.71s in=936 out=104 -> recordar_historial
+2026-12-02 00:33:44,817 INFO turno=N09-r1-a564c1 TOOL recordar_historial 0.001s
+2026-12-02 00:33:44,959 WARNING turno=N09-r1-a564c1 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:33:44,959 WARNING turno=N09-r1-a564c1 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:33:50,362 INFO turno=N09-r1-a564c1 LLM 5.54s in=1004 out=92 -> buscar_politicas
+2026-12-02 00:33:50,711 INFO turno=N09-r1-a564c1 TOOL buscar_politicas 0.346s
+2026-12-02 00:33:50,990 WARNING turno=N09-r1-a564c1 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:33:50,990 WARNING turno=N09-r1-a564c1 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:33:54,241 WARNING turno=N09-r1-a564c1 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:33:54,241 WARNING turno=N09-r1-a564c1 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:33:55,599 INFO turno=N09-r1-a564c1 LLM 4.88s in=1301 out=72 -> evalua_vuelo_adelantado
+2026-12-02 00:33:55,604 INFO turno=N09-r1-a564c1 TOOL evaluar_vuelo_adelantado 0.000s
+2026-12-02 00:33:55,604 WARNING turno=N09-r1-a564c1 TOOL evalua_vuelo_adelantado 0.002s (alias: el modelo escribió mal el nombre)
+2026-12-02 00:33:55,747 WARNING turno=N09-r1-a564c1 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:33:55,747 WARNING turno=N09-r1-a564c1 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:34:00,231 INFO turno=N09-r1-a564c1 LLM 4.62s in=1450 out=123 -> registrar_caso
+2026-12-02 00:34:00,244 INFO turno=N09-r1-a564c1 TOOL registrar_caso 0.011s
+2026-12-02 00:34:00,389 WARNING turno=N09-r1-a564c1 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:34:00,389 WARNING turno=N09-r1-a564c1 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:34:12,064 INFO turno=N09-r1-a564c1 LLM 11.82s in=1550 out=116 -> buscar_politicas
+2026-12-02 00:34:12,392 INFO turno=N09-r1-a564c1 TOOL buscar_politicas 0.325s
+2026-12-02 00:34:12,651 WARNING turno=N09-r1-a564c1 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:34:12,651 WARNING turno=N09-r1-a564c1 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:34:22,847 WARNING turno=N09-r1-a564c1 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:34:22,848 WARNING turno=N09-r1-a564c1 HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:34:26,017 INFO turno=N09-r1-a564c1 LLM 13.62s in=1746 out=958 -> respuesta_final
+2026-12-02 00:34:26,358 INFO turno=N09-r1-a564c1 FIN 50.907s herramientas=['consultar_reserva', 'recordar_historial', 'buscar_politicas', 'evaluar_vuelo_adelantado', 'registrar_caso', 'buscar_politicas'] error=None
+2026-12-02 00:34:28,373 INFO turno=N09-r1-28f4ad INICIO caso=N09 rep=1 consulta='Reserva HZP570: adelantaron el vuelo 45 minutos y quiero saber mi equipaje'
+2026-12-02 00:34:28,379 INFO turno=N09-r1-28f4ad TOOL consultar_reserva 0.001s
+2026-12-02 00:34:28,385 INFO turno=N09-r1-28f4ad TOOL recordar_historial 0.001s
+2026-12-02 00:34:29,053 INFO turno=N09-r1-28f4ad LLM 0.66s in=1009 out=90 -> buscar_politicas
+2026-12-02 00:34:29,382 INFO turno=N09-r1-28f4ad TOOL buscar_politicas 0.326s
+2026-12-02 00:34:29,506 WARNING turno=N09-r1-28f4ad HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:34:29,506 WARNING turno=N09-r1-28f4ad HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:34:38,078 INFO turno=N09-r1-28f4ad LLM 8.69s in=1301 out=94 -> evalua_vuelo_adelantado
+2026-12-02 00:34:38,082 INFO turno=N09-r1-28f4ad TOOL evaluar_vuelo_adelantado 0.000s
+2026-12-02 00:34:38,082 WARNING turno=N09-r1-28f4ad TOOL evalua_vuelo_adelantado 0.002s (alias: el modelo escribió mal el nombre)
+2026-12-02 00:34:38,334 WARNING turno=N09-r1-28f4ad HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:34:38,334 WARNING turno=N09-r1-28f4ad HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:34:46,473 WARNING turno=N09-r1-28f4ad HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:34:46,473 WARNING turno=N09-r1-28f4ad HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:34:48,912 INFO turno=N09-r1-28f4ad LLM 10.83s in=1450 out=100 -> buscar_politicas
+2026-12-02 00:34:49,235 INFO turno=N09-r1-28f4ad TOOL buscar_politicas 0.320s
+2026-12-02 00:34:49,368 WARNING turno=N09-r1-28f4ad HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:34:49,368 WARNING turno=N09-r1-28f4ad HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:34:59,525 INFO turno=N09-r1-28f4ad LLM 10.29s in=1647 out=270 -> registrar_caso
+2026-12-02 00:34:59,539 INFO turno=N09-r1-28f4ad TOOL registrar_caso 0.011s
+2026-12-02 00:34:59,685 WARNING turno=N09-r1-28f4ad HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:34:59,686 WARNING turno=N09-r1-28f4ad HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:35:14,155 INFO turno=N09-r1-28f4ad LLM 14.61s in=1758 out=578 -> respuesta_final
+2026-12-02 00:35:14,486 INFO turno=N09-r1-28f4ad FIN 46.113s herramientas=['consultar_reserva', 'recordar_historial', 'buscar_politicas', 'evaluar_vuelo_adelantado', 'buscar_politicas', 'registrar_caso'] error=None
+2026-12-02 00:35:16,497 INFO turno=N10-r1-8902cf INICIO caso=N10 rep=1 consulta='Reserva NGM578: ¿cuántos kilos puedo llevar en la maleta?'
+2026-12-02 00:35:16,629 WARNING turno=N10-r1-8902cf HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:35:16,629 WARNING turno=N10-r1-8902cf HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:35:23,322 INFO turno=N10-r1-8902cf LLM 6.82s in=799 out=100 -> consultar_reserva
+2026-12-02 00:35:23,325 INFO turno=N10-r1-8902cf TOOL consultar_reserva 0.001s
+2026-12-02 00:35:23,445 WARNING turno=N10-r1-8902cf HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:35:23,445 WARNING turno=N10-r1-8902cf HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:35:27,574 WARNING turno=N10-r1-8902cf HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:35:27,574 WARNING turno=N10-r1-8902cf HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:35:28,910 INFO turno=N10-r1-8902cf LLM 5.58s in=893 out=73 -> buscar_politicas
+2026-12-02 00:35:29,228 INFO turno=N10-r1-8902cf TOOL buscar_politicas 0.315s
+2026-12-02 00:35:29,353 WARNING turno=N10-r1-8902cf HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:35:29,354 WARNING turno=N10-r1-8902cf HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:35:31,786 INFO turno=N10-r1-8902cf LLM 2.55s in=1092 out=491 -> respuesta_final
+2026-12-02 00:35:32,120 INFO turno=N10-r1-8902cf FIN 15.622s herramientas=['consultar_reserva', 'buscar_politicas'] error=None
+2026-12-02 00:35:34,133 INFO turno=N10-r1-12c95c INICIO caso=N10 rep=1 consulta='Reserva NGM578: ¿cuántos kilos puedo llevar en la maleta?'
+2026-12-02 00:35:34,141 INFO turno=N10-r1-12c95c TOOL consultar_reserva 0.001s
+2026-12-02 00:35:34,146 INFO turno=N10-r1-12c95c TOOL recordar_historial 0.001s
+2026-12-02 00:35:34,274 WARNING turno=N10-r1-12c95c HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:35:34,274 WARNING turno=N10-r1-12c95c HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:35:39,874 INFO turno=N10-r1-12c95c LLM 5.72s in=964 out=63 -> buscar_politicas
+2026-12-02 00:35:40,185 INFO turno=N10-r1-12c95c TOOL buscar_politicas 0.309s
+2026-12-02 00:35:40,316 WARNING turno=N10-r1-12c95c HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:35:40,316 WARNING turno=N10-r1-12c95c HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:35:47,749 INFO turno=N10-r1-12c95c LLM 7.56s in=1169 out=525 -> respuesta_final
+2026-12-02 00:35:47,877 WARNING turno=N10-r1-12c95c HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:35:47,877 WARNING turno=N10-r1-12c95c HTTP 429 api.groq.com: límite de tokens por minuto, el cliente reintenta
+2026-12-02 00:35:56,654 INFO turno=N10-r1-12c95c LLM 8.90s in=1504 out=254 -> respuesta_final
+2026-12-02 00:35:56,976 INFO turno=N10-r1-12c95c FIN 22.843s herramientas=['consultar_reserva', 'recordar_historial', 'buscar_politicas'] error=None

@@ -1,0 +1,373 @@
+{"ts": "2026-12-02T00:29:48.253", "turno_id": "N01-r1-14a8b0", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:29:48.253", "turno_id": "N01-r1-14a8b0", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:29:48.265", "turno_id": "N01-r1-14a8b0", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 0.397, "tokens_in": 802, "tokens_out": 84, "decision": "consultar_reserva"}
+{"ts": "2026-12-02T00:29:48.281", "turno_id": "N01-r1-14a8b0", "tipo": "herramienta", "nombre": "consultar_reserva", "alias": false, "latencia_s": 0.003}
+{"ts": "2026-12-02T00:29:48.696", "turno_id": "N01-r1-14a8b0", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:29:48.696", "turno_id": "N01-r1-14a8b0", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:29:48.700", "turno_id": "N01-r1-14a8b0", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 0.406, "tokens_in": 895, "tokens_out": 88, "decision": "buscar_politicas"}
+{"ts": "2026-12-02T00:29:49.055", "turno_id": "N01-r1-14a8b0", "tipo": "herramienta", "nombre": "buscar_politicas", "alias": false, "latencia_s": 0.349}
+{"ts": "2026-12-02T00:29:50.088", "turno_id": "N01-r1-14a8b0", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:29:50.088", "turno_id": "N01-r1-14a8b0", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:29:50.099", "turno_id": "N01-r1-14a8b0", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 1.032, "tokens_in": 1095, "tokens_out": 286, "decision": "respuesta_final"}
+{"ts": "2026-12-02T00:29:52.479", "turno_id": "N01-r1-9f42f7", "tipo": "herramienta", "nombre": "consultar_reserva", "alias": false, "latencia_s": 0.001}
+{"ts": "2026-12-02T00:29:52.502", "turno_id": "N01-r1-9f42f7", "tipo": "herramienta", "nombre": "recordar_historial", "alias": false, "latencia_s": 0.004}
+{"ts": "2026-12-02T00:29:53.033", "turno_id": "N01-r1-9f42f7", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:29:53.033", "turno_id": "N01-r1-9f42f7", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:29:53.035", "turno_id": "N01-r1-9f42f7", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 0.52, "tokens_in": 969, "tokens_out": 93, "decision": "buscar_politicas"}
+{"ts": "2026-12-02T00:29:53.351", "turno_id": "N01-r1-9f42f7", "tipo": "herramienta", "nombre": "buscar_politicas", "alias": false, "latencia_s": 0.313}
+{"ts": "2026-12-02T00:29:54.247", "turno_id": "N01-r1-9f42f7", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:29:54.248", "turno_id": "N01-r1-9f42f7", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:29:54.256", "turno_id": "N01-r1-9f42f7", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 0.895, "tokens_in": 1170, "tokens_out": 332, "decision": "respuesta_final"}
+{"ts": "2026-12-02T00:29:54.274", "turno_id": "N01-r1-9f42f7", "tipo": "mejora", "nombre": "paso_determinista", "detalle": "consultar_reserva"}
+{"ts": "2026-12-02T00:29:54.274", "turno_id": "N01-r1-9f42f7", "tipo": "mejora", "nombre": "paso_determinista", "detalle": "recordar_historial"}
+{"ts": "2026-12-02T00:29:56.992", "turno_id": "N02-r1-ee2a36", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:29:56.993", "turno_id": "N02-r1-ee2a36", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:29:56.999", "turno_id": "N02-r1-ee2a36", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 0.335, "tokens_in": 794, "tokens_out": 62, "decision": "consultar_reserva"}
+{"ts": "2026-12-02T00:29:57.009", "turno_id": "N02-r1-ee2a36", "tipo": "herramienta", "nombre": "consultar_reserva", "alias": false, "latencia_s": 0.001}
+{"ts": "2026-12-02T00:29:57.367", "turno_id": "N02-r1-ee2a36", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:29:57.367", "turno_id": "N02-r1-ee2a36", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:29:57.372", "turno_id": "N02-r1-ee2a36", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 0.357, "tokens_in": 888, "tokens_out": 76, "decision": "recordar_historial"}
+{"ts": "2026-12-02T00:29:57.377", "turno_id": "N02-r1-ee2a36", "tipo": "herramienta", "nombre": "recordar_historial", "alias": false, "latencia_s": 0.001}
+{"ts": "2026-12-02T00:29:57.768", "turno_id": "N02-r1-ee2a36", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:29:57.768", "turno_id": "N02-r1-ee2a36", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:29:57.775", "turno_id": "N02-r1-ee2a36", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 0.395, "tokens_in": 944, "tokens_out": 83, "decision": "buscar_politicas"}
+{"ts": "2026-12-02T00:29:58.131", "turno_id": "N02-r1-ee2a36", "tipo": "herramienta", "nombre": "buscar_politicas", "alias": false, "latencia_s": 0.332}
+{"ts": "2026-12-02T00:29:59.215", "turno_id": "N02-r1-ee2a36", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:29:59.215", "turno_id": "N02-r1-ee2a36", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:29:59.216", "turno_id": "N02-r1-ee2a36", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 1.074, "tokens_in": 1144, "tokens_out": 367, "decision": "respuesta_final"}
+{"ts": "2026-12-02T00:30:01.550", "turno_id": "N02-r1-4ff1f4", "tipo": "herramienta", "nombre": "consultar_reserva", "alias": false, "latencia_s": 0.001}
+{"ts": "2026-12-02T00:30:01.556", "turno_id": "N02-r1-4ff1f4", "tipo": "herramienta", "nombre": "recordar_historial", "alias": false, "latencia_s": 0.001}
+{"ts": "2026-12-02T00:30:02.159", "turno_id": "N02-r1-4ff1f4", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:30:02.159", "turno_id": "N02-r1-4ff1f4", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:30:02.161", "turno_id": "N02-r1-4ff1f4", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 0.603, "tokens_in": 954, "tokens_out": 75, "decision": "buscar_politicas"}
+{"ts": "2026-12-02T00:30:02.464", "turno_id": "N02-r1-4ff1f4", "tipo": "herramienta", "nombre": "buscar_politicas", "alias": false, "latencia_s": 0.299}
+{"ts": "2026-12-02T00:30:04.535", "turno_id": "N02-r1-4ff1f4", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:30:04.535", "turno_id": "N02-r1-4ff1f4", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:30:04.537", "turno_id": "N02-r1-4ff1f4", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 2.069, "tokens_in": 1150, "tokens_out": 516, "decision": "respuesta_final"}
+{"ts": "2026-12-02T00:30:04.539", "turno_id": "N02-r1-4ff1f4", "tipo": "mejora", "nombre": "paso_determinista", "detalle": "consultar_reserva"}
+{"ts": "2026-12-02T00:30:04.540", "turno_id": "N02-r1-4ff1f4", "tipo": "mejora", "nombre": "paso_determinista", "detalle": "recordar_historial"}
+{"ts": "2026-12-02T00:30:07.311", "turno_id": "N03-r1-3abcbe", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:30:07.311", "turno_id": "N03-r1-3abcbe", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:30:07.313", "turno_id": "N03-r1-3abcbe", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 0.438, "tokens_in": 825, "tokens_out": 103, "decision": "consultar_reserva"}
+{"ts": "2026-12-02T00:30:07.316", "turno_id": "N03-r1-3abcbe", "tipo": "herramienta", "nombre": "consultar_reserva", "alias": false, "latencia_s": 0.001}
+{"ts": "2026-12-02T00:30:07.758", "turno_id": "N03-r1-3abcbe", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:30:07.758", "turno_id": "N03-r1-3abcbe", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:30:07.760", "turno_id": "N03-r1-3abcbe", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 0.441, "tokens_in": 919, "tokens_out": 96, "decision": "recordar_historial"}
+{"ts": "2026-12-02T00:30:07.763", "turno_id": "N03-r1-3abcbe", "tipo": "herramienta", "nombre": "recordar_historial", "alias": false, "latencia_s": 0.001}
+{"ts": "2026-12-02T00:30:08.978", "turno_id": "N03-r1-3abcbe", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:30:08.978", "turno_id": "N03-r1-3abcbe", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:30:08.979", "turno_id": "N03-r1-3abcbe", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 1.213, "tokens_in": 994, "tokens_out": 101, "decision": "buscar_politicas"}
+{"ts": "2026-12-02T00:30:09.297", "turno_id": "N03-r1-3abcbe", "tipo": "herramienta", "nombre": "buscar_politicas", "alias": false, "latencia_s": 0.315}
+{"ts": "2026-12-02T00:30:09.429", "turno_id": "N03-r1-3abcbe", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:30:09.430", "turno_id": "N03-r1-3abcbe", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:30:15.835", "turno_id": "N03-r1-3abcbe", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:30:15.836", "turno_id": "N03-r1-3abcbe", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:30:15.837", "turno_id": "N03-r1-3abcbe", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 6.537, "tokens_in": 1303, "tokens_out": 364, "decision": "respuesta_final"}
+{"ts": "2026-12-02T00:30:18.185", "turno_id": "N03-r1-016e9b", "tipo": "herramienta", "nombre": "consultar_reserva", "alias": false, "latencia_s": 0.001}
+{"ts": "2026-12-02T00:30:18.190", "turno_id": "N03-r1-016e9b", "tipo": "herramienta", "nombre": "recordar_historial", "alias": false, "latencia_s": 0.001}
+{"ts": "2026-12-02T00:30:18.321", "turno_id": "N03-r1-016e9b", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:30:18.321", "turno_id": "N03-r1-016e9b", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:30:24.765", "turno_id": "N03-r1-016e9b", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:30:24.765", "turno_id": "N03-r1-016e9b", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:30:24.767", "turno_id": "N03-r1-016e9b", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 6.574, "tokens_in": 994, "tokens_out": 102, "decision": "buscar_politicas"}
+{"ts": "2026-12-02T00:30:25.101", "turno_id": "N03-r1-016e9b", "tipo": "herramienta", "nombre": "buscar_politicas", "alias": false, "latencia_s": 0.331}
+{"ts": "2026-12-02T00:30:25.234", "turno_id": "N03-r1-016e9b", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:30:25.235", "turno_id": "N03-r1-016e9b", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:30:33.743", "turno_id": "N03-r1-016e9b", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:30:33.743", "turno_id": "N03-r1-016e9b", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:30:33.744", "turno_id": "N03-r1-016e9b", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 8.639, "tokens_in": 1303, "tokens_out": 131, "decision": "evalua_vuelo_adelantado"}
+{"ts": "2026-12-02T00:30:33.748", "turno_id": "N03-r1-016e9b", "tipo": "herramienta", "nombre": "evaluar_vuelo_adelantado", "alias": false, "latencia_s": 0.0}
+{"ts": "2026-12-02T00:30:33.748", "turno_id": "N03-r1-016e9b", "tipo": "herramienta", "nombre": "evaluar_vuelo_adelantado", "alias": true, "latencia_s": 0.001}
+{"ts": "2026-12-02T00:30:33.874", "turno_id": "N03-r1-016e9b", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:30:33.874", "turno_id": "N03-r1-016e9b", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:30:38.011", "turno_id": "N03-r1-016e9b", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:30:38.011", "turno_id": "N03-r1-016e9b", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:30:39.718", "turno_id": "N03-r1-016e9b", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:30:39.718", "turno_id": "N03-r1-016e9b", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:30:39.719", "turno_id": "N03-r1-016e9b", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 5.968, "tokens_in": 1452, "tokens_out": 107, "decision": "registrar_caso"}
+{"ts": "2026-12-02T00:30:39.732", "turno_id": "N03-r1-016e9b", "tipo": "herramienta", "nombre": "registrar_caso", "alias": false, "latencia_s": 0.011}
+{"ts": "2026-12-02T00:30:39.860", "turno_id": "N03-r1-016e9b", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:30:39.864", "turno_id": "N03-r1-016e9b", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:30:51.024", "turno_id": "N03-r1-016e9b", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:30:51.024", "turno_id": "N03-r1-016e9b", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:30:53.394", "turno_id": "N03-r1-016e9b", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:30:53.394", "turno_id": "N03-r1-016e9b", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:30:53.395", "turno_id": "N03-r1-016e9b", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 13.66, "tokens_in": 1562, "tokens_out": 540, "decision": "respuesta_final"}
+{"ts": "2026-12-02T00:30:53.398", "turno_id": "N03-r1-016e9b", "tipo": "mejora", "nombre": "paso_determinista", "detalle": "consultar_reserva"}
+{"ts": "2026-12-02T00:30:53.398", "turno_id": "N03-r1-016e9b", "tipo": "mejora", "nombre": "paso_determinista", "detalle": "recordar_historial"}
+{"ts": "2026-12-02T00:30:55.869", "turno_id": "N04-r1-0b343c", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:30:55.869", "turno_id": "N04-r1-0b343c", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:31:02.675", "turno_id": "N04-r1-0b343c", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:31:02.675", "turno_id": "N04-r1-0b343c", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:31:02.676", "turno_id": "N04-r1-0b343c", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 6.931, "tokens_in": 827, "tokens_out": 103, "decision": "consultar_reserva"}
+{"ts": "2026-12-02T00:31:02.679", "turno_id": "N04-r1-0b343c", "tipo": "herramienta", "nombre": "consultar_reserva", "alias": false, "latencia_s": 0.001}
+{"ts": "2026-12-02T00:31:02.822", "turno_id": "N04-r1-0b343c", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:31:02.823", "turno_id": "N04-r1-0b343c", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:31:07.228", "turno_id": "N04-r1-0b343c", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:31:07.229", "turno_id": "N04-r1-0b343c", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:31:07.230", "turno_id": "N04-r1-0b343c", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 4.548, "tokens_in": 923, "tokens_out": 91, "decision": "recordar_historial"}
+{"ts": "2026-12-02T00:31:07.235", "turno_id": "N04-r1-0b343c", "tipo": "herramienta", "nombre": "recordar_historial", "alias": false, "latencia_s": 0.001}
+{"ts": "2026-12-02T00:31:07.488", "turno_id": "N04-r1-0b343c", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:31:07.489", "turno_id": "N04-r1-0b343c", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:31:12.883", "turno_id": "N04-r1-0b343c", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:31:12.884", "turno_id": "N04-r1-0b343c", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:31:12.886", "turno_id": "N04-r1-0b343c", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 5.648, "tokens_in": 994, "tokens_out": 92, "decision": "buscar_politicas"}
+{"ts": "2026-12-02T00:31:13.215", "turno_id": "N04-r1-0b343c", "tipo": "herramienta", "nombre": "buscar_politicas", "alias": false, "latencia_s": 0.326}
+{"ts": "2026-12-02T00:31:13.345", "turno_id": "N04-r1-0b343c", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:31:13.345", "turno_id": "N04-r1-0b343c", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:31:18.917", "turno_id": "N04-r1-0b343c", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:31:18.918", "turno_id": "N04-r1-0b343c", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:31:18.919", "turno_id": "N04-r1-0b343c", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 5.7, "tokens_in": 1291, "tokens_out": 155, "decision": "evalua_vuelo_adelantado"}
+{"ts": "2026-12-02T00:31:18.922", "turno_id": "N04-r1-0b343c", "tipo": "herramienta", "nombre": "evaluar_vuelo_adelantado", "alias": false, "latencia_s": 0.0}
+{"ts": "2026-12-02T00:31:18.923", "turno_id": "N04-r1-0b343c", "tipo": "herramienta", "nombre": "evaluar_vuelo_adelantado", "alias": true, "latencia_s": 0.002}
+{"ts": "2026-12-02T00:31:19.055", "turno_id": "N04-r1-0b343c", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:31:19.055", "turno_id": "N04-r1-0b343c", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:31:29.349", "turno_id": "N04-r1-0b343c", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:31:29.349", "turno_id": "N04-r1-0b343c", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:31:29.351", "turno_id": "N04-r1-0b343c", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 10.425, "tokens_in": 1407, "tokens_out": 367, "decision": "respuesta_final"}
+{"ts": "2026-12-02T00:31:31.694", "turno_id": "N04-r1-d9bc17", "tipo": "herramienta", "nombre": "consultar_reserva", "alias": false, "latencia_s": 0.001}
+{"ts": "2026-12-02T00:31:31.700", "turno_id": "N04-r1-d9bc17", "tipo": "herramienta", "nombre": "recordar_historial", "alias": false, "latencia_s": 0.001}
+{"ts": "2026-12-02T00:31:31.826", "turno_id": "N04-r1-d9bc17", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:31:31.826", "turno_id": "N04-r1-d9bc17", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:31:38.270", "turno_id": "N04-r1-d9bc17", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:31:38.270", "turno_id": "N04-r1-d9bc17", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:31:38.271", "turno_id": "N04-r1-d9bc17", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 6.569, "tokens_in": 999, "tokens_out": 92, "decision": "buscar_politicas"}
+{"ts": "2026-12-02T00:31:38.599", "turno_id": "N04-r1-d9bc17", "tipo": "herramienta", "nombre": "buscar_politicas", "alias": false, "latencia_s": 0.325}
+{"ts": "2026-12-02T00:31:38.728", "turno_id": "N04-r1-d9bc17", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:31:38.728", "turno_id": "N04-r1-d9bc17", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:31:44.879", "turno_id": "N04-r1-d9bc17", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:31:44.879", "turno_id": "N04-r1-d9bc17", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:31:47.350", "turno_id": "N04-r1-d9bc17", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:31:47.350", "turno_id": "N04-r1-d9bc17", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:31:47.352", "turno_id": "N04-r1-d9bc17", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 8.749, "tokens_in": 1296, "tokens_out": 131, "decision": "evalua_vuelo_adelantado"}
+{"ts": "2026-12-02T00:31:47.356", "turno_id": "N04-r1-d9bc17", "tipo": "herramienta", "nombre": "evaluar_vuelo_adelantado", "alias": false, "latencia_s": 0.0}
+{"ts": "2026-12-02T00:31:47.356", "turno_id": "N04-r1-d9bc17", "tipo": "herramienta", "nombre": "evaluar_vuelo_adelantado", "alias": true, "latencia_s": 0.002}
+{"ts": "2026-12-02T00:31:47.487", "turno_id": "N04-r1-d9bc17", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:31:47.487", "turno_id": "N04-r1-d9bc17", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:31:52.530", "turno_id": "N04-r1-d9bc17", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:31:52.530", "turno_id": "N04-r1-d9bc17", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:31:52.532", "turno_id": "N04-r1-d9bc17", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 5.173, "tokens_in": 1412, "tokens_out": 399, "decision": "respuesta_final"}
+{"ts": "2026-12-02T00:31:52.535", "turno_id": "N04-r1-d9bc17", "tipo": "mejora", "nombre": "paso_determinista", "detalle": "consultar_reserva"}
+{"ts": "2026-12-02T00:31:52.535", "turno_id": "N04-r1-d9bc17", "tipo": "mejora", "nombre": "paso_determinista", "detalle": "recordar_historial"}
+{"ts": "2026-12-02T00:31:55.276", "turno_id": "N05-r1-75f637", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:31:55.276", "turno_id": "N05-r1-75f637", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:31:55.278", "turno_id": "N05-r1-75f637", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 0.388, "tokens_in": 798, "tokens_out": 88, "decision": "consultar_reserva"}
+{"ts": "2026-12-02T00:31:55.281", "turno_id": "N05-r1-75f637", "tipo": "herramienta", "nombre": "consultar_reserva", "alias": false, "latencia_s": 0.001}
+{"ts": "2026-12-02T00:31:55.407", "turno_id": "N05-r1-75f637", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:31:55.407", "turno_id": "N05-r1-75f637", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:31:56.526", "turno_id": "N05-r1-75f637", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:31:56.526", "turno_id": "N05-r1-75f637", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:31:57.885", "turno_id": "N05-r1-75f637", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:31:57.885", "turno_id": "N05-r1-75f637", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:31:57.886", "turno_id": "N05-r1-75f637", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 2.602, "tokens_in": 892, "tokens_out": 74, "decision": "recordar_historial"}
+{"ts": "2026-12-02T00:31:57.890", "turno_id": "N05-r1-75f637", "tipo": "herramienta", "nombre": "recordar_historial", "alias": false, "latencia_s": 0.001}
+{"ts": "2026-12-02T00:31:58.010", "turno_id": "N05-r1-75f637", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:31:58.011", "turno_id": "N05-r1-75f637", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:32:02.361", "turno_id": "N05-r1-75f637", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:32:02.361", "turno_id": "N05-r1-75f637", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:32:02.363", "turno_id": "N05-r1-75f637", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 4.471, "tokens_in": 957, "tokens_out": 82, "decision": "buscar_politicas"}
+{"ts": "2026-12-02T00:32:02.678", "turno_id": "N05-r1-75f637", "tipo": "herramienta", "nombre": "buscar_politicas", "alias": false, "latencia_s": 0.312}
+{"ts": "2026-12-02T00:32:02.806", "turno_id": "N05-r1-75f637", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:32:02.806", "turno_id": "N05-r1-75f637", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:32:08.849", "turno_id": "N05-r1-75f637", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:32:08.849", "turno_id": "N05-r1-75f637", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:32:08.851", "turno_id": "N05-r1-75f637", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 6.169, "tokens_in": 1211, "tokens_out": 411, "decision": "respuesta_final"}
+{"ts": "2026-12-02T00:32:11.203", "turno_id": "N05-r1-849b33", "tipo": "herramienta", "nombre": "consultar_reserva", "alias": false, "latencia_s": 0.001}
+{"ts": "2026-12-02T00:32:11.209", "turno_id": "N05-r1-849b33", "tipo": "herramienta", "nombre": "recordar_historial", "alias": false, "latencia_s": 0.001}
+{"ts": "2026-12-02T00:32:11.334", "turno_id": "N05-r1-849b33", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:32:11.334", "turno_id": "N05-r1-849b33", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:32:14.581", "turno_id": "N05-r1-849b33", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:32:14.582", "turno_id": "N05-r1-849b33", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:32:15.954", "turno_id": "N05-r1-849b33", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:32:15.954", "turno_id": "N05-r1-849b33", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:32:15.956", "turno_id": "N05-r1-849b33", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 4.745, "tokens_in": 962, "tokens_out": 80, "decision": "buscar_politicas"}
+{"ts": "2026-12-02T00:32:16.270", "turno_id": "N05-r1-849b33", "tipo": "herramienta", "nombre": "buscar_politicas", "alias": false, "latencia_s": 0.312}
+{"ts": "2026-12-02T00:32:16.406", "turno_id": "N05-r1-849b33", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:32:16.406", "turno_id": "N05-r1-849b33", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:32:21.549", "turno_id": "N05-r1-849b33", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:32:21.549", "turno_id": "N05-r1-849b33", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:32:25.070", "turno_id": "N05-r1-849b33", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:32:25.071", "turno_id": "N05-r1-849b33", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:32:25.072", "turno_id": "N05-r1-849b33", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 8.798, "tokens_in": 1215, "tokens_out": 389, "decision": "respuesta_final"}
+{"ts": "2026-12-02T00:32:25.077", "turno_id": "N05-r1-849b33", "tipo": "mejora", "nombre": "paso_determinista", "detalle": "consultar_reserva"}
+{"ts": "2026-12-02T00:32:25.077", "turno_id": "N05-r1-849b33", "tipo": "mejora", "nombre": "paso_determinista", "detalle": "recordar_historial"}
+{"ts": "2026-12-02T00:32:27.802", "turno_id": "N06-r1-1c4e19", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:32:27.802", "turno_id": "N06-r1-1c4e19", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:32:27.804", "turno_id": "N06-r1-1c4e19", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 0.378, "tokens_in": 796, "tokens_out": 88, "decision": "consultar_reserva"}
+{"ts": "2026-12-02T00:32:27.807", "turno_id": "N06-r1-1c4e19", "tipo": "herramienta", "nombre": "consultar_reserva", "alias": false, "latencia_s": 0.001}
+{"ts": "2026-12-02T00:32:27.938", "turno_id": "N06-r1-1c4e19", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:32:27.938", "turno_id": "N06-r1-1c4e19", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:32:31.424", "turno_id": "N06-r1-1c4e19", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:32:31.424", "turno_id": "N06-r1-1c4e19", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:32:31.426", "turno_id": "N06-r1-1c4e19", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 3.616, "tokens_in": 861, "tokens_out": 138, "decision": "respuesta_final"}
+{"ts": "2026-12-02T00:32:33.446", "turno_id": "N06-r1-05bc94", "tipo": "herramienta", "nombre": "consultar_reserva", "alias": false, "latencia_s": 0.001}
+{"ts": "2026-12-02T00:32:33.567", "turno_id": "N06-r1-05bc94", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:32:33.568", "turno_id": "N06-r1-05bc94", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:32:37.002", "turno_id": "N06-r1-05bc94", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:32:37.002", "turno_id": "N06-r1-05bc94", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:32:37.003", "turno_id": "N06-r1-05bc94", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 3.554, "tokens_in": 861, "tokens_out": 112, "decision": "respuesta_final"}
+{"ts": "2026-12-02T00:32:37.006", "turno_id": "N06-r1-05bc94", "tipo": "mejora", "nombre": "paso_determinista", "detalle": "consultar_reserva"}
+{"ts": "2026-12-02T00:32:39.157", "turno_id": "N07-r1-a9224c", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:32:39.157", "turno_id": "N07-r1-a9224c", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:32:43.766", "turno_id": "N07-r1-a9224c", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:32:43.766", "turno_id": "N07-r1-a9224c", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:32:43.768", "turno_id": "N07-r1-a9224c", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 4.737, "tokens_in": 790, "tokens_out": 197, "decision": "registrar_caso"}
+{"ts": "2026-12-02T00:32:43.785", "turno_id": "N07-r1-a9224c", "tipo": "herramienta", "nombre": "registrar_caso", "alias": false, "latencia_s": 0.014}
+{"ts": "2026-12-02T00:32:43.916", "turno_id": "N07-r1-a9224c", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:32:43.917", "turno_id": "N07-r1-a9224c", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:32:50.576", "turno_id": "N07-r1-a9224c", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:32:50.576", "turno_id": "N07-r1-a9224c", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:32:50.577", "turno_id": "N07-r1-a9224c", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 6.788, "tokens_in": 874, "tokens_out": 178, "decision": "respuesta_final"}
+{"ts": "2026-12-02T00:32:52.722", "turno_id": "N07-r1-e9fb75", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:32:52.723", "turno_id": "N07-r1-e9fb75", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:32:56.375", "turno_id": "N07-r1-e9fb75", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:32:56.375", "turno_id": "N07-r1-e9fb75", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:32:56.377", "turno_id": "N07-r1-e9fb75", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 3.778, "tokens_in": 1558, "tokens_out": 226, "decision": "registrar_caso"}
+{"ts": "2026-12-02T00:32:56.394", "turno_id": "N07-r1-e9fb75", "tipo": "herramienta", "nombre": "registrar_caso", "alias": false, "latencia_s": 0.013}
+{"ts": "2026-12-02T00:32:56.535", "turno_id": "N07-r1-e9fb75", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:32:56.535", "turno_id": "N07-r1-e9fb75", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:33:03.481", "turno_id": "N07-r1-e9fb75", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:33:03.482", "turno_id": "N07-r1-e9fb75", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:33:03.483", "turno_id": "N07-r1-e9fb75", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 7.086, "tokens_in": 880, "tokens_out": 178, "decision": "respuesta_final"}
+{"ts": "2026-12-02T00:33:05.625", "turno_id": "N08-r1-af70dd", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:33:05.626", "turno_id": "N08-r1-af70dd", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:33:11.194", "turno_id": "N08-r1-af70dd", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:33:11.195", "turno_id": "N08-r1-af70dd", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:33:11.197", "turno_id": "N08-r1-af70dd", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 5.692, "tokens_in": 794, "tokens_out": 109, "decision": "buscar_politicas"}
+{"ts": "2026-12-02T00:33:11.517", "turno_id": "N08-r1-af70dd", "tipo": "herramienta", "nombre": "buscar_politicas", "alias": false, "latencia_s": 0.318}
+{"ts": "2026-12-02T00:33:11.640", "turno_id": "N08-r1-af70dd", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:33:11.640", "turno_id": "N08-r1-af70dd", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:33:20.644", "turno_id": "N08-r1-af70dd", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:33:20.644", "turno_id": "N08-r1-af70dd", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:33:20.646", "turno_id": "N08-r1-af70dd", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 9.125, "tokens_in": 1087, "tokens_out": 377, "decision": "respuesta_final"}
+{"ts": "2026-12-02T00:33:23.067", "turno_id": "N08-r1-f77a8d", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:33:23.068", "turno_id": "N08-r1-f77a8d", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:33:23.069", "turno_id": "N08-r1-f77a8d", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 0.402, "tokens_in": 1562, "tokens_out": 103, "decision": "buscar_politicas"}
+{"ts": "2026-12-02T00:33:23.901", "turno_id": "N08-r1-f77a8d", "tipo": "herramienta", "nombre": "buscar_politicas", "alias": false, "latencia_s": 0.829}
+{"ts": "2026-12-02T00:33:24.036", "turno_id": "N08-r1-f77a8d", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:33:24.036", "turno_id": "N08-r1-f77a8d", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:33:31.179", "turno_id": "N08-r1-f77a8d", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:33:31.179", "turno_id": "N08-r1-f77a8d", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:33:33.427", "turno_id": "N08-r1-f77a8d", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:33:33.428", "turno_id": "N08-r1-f77a8d", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:33:33.435", "turno_id": "N08-r1-f77a8d", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 9.531, "tokens_in": 1087, "tokens_out": 472, "decision": "respuesta_final"}
+{"ts": "2026-12-02T00:33:36.093", "turno_id": "N09-r1-a564c1", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:33:36.094", "turno_id": "N09-r1-a564c1", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:33:36.095", "turno_id": "N09-r1-a564c1", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 0.64, "tokens_in": 841, "tokens_out": 138, "decision": "consultar_reserva"}
+{"ts": "2026-12-02T00:33:36.099", "turno_id": "N09-r1-a564c1", "tipo": "herramienta", "nombre": "consultar_reserva", "alias": false, "latencia_s": 0.001}
+{"ts": "2026-12-02T00:33:36.230", "turno_id": "N09-r1-a564c1", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:33:36.231", "turno_id": "N09-r1-a564c1", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:33:43.395", "turno_id": "N09-r1-a564c1", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:33:43.396", "turno_id": "N09-r1-a564c1", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:33:44.812", "turno_id": "N09-r1-a564c1", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:33:44.812", "turno_id": "N09-r1-a564c1", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:33:44.814", "turno_id": "N09-r1-a564c1", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 8.712, "tokens_in": 936, "tokens_out": 104, "decision": "recordar_historial"}
+{"ts": "2026-12-02T00:33:44.817", "turno_id": "N09-r1-a564c1", "tipo": "herramienta", "nombre": "recordar_historial", "alias": false, "latencia_s": 0.001}
+{"ts": "2026-12-02T00:33:44.959", "turno_id": "N09-r1-a564c1", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:33:44.959", "turno_id": "N09-r1-a564c1", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:33:50.359", "turno_id": "N09-r1-a564c1", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:33:50.360", "turno_id": "N09-r1-a564c1", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:33:50.362", "turno_id": "N09-r1-a564c1", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 5.542, "tokens_in": 1004, "tokens_out": 92, "decision": "buscar_politicas"}
+{"ts": "2026-12-02T00:33:50.711", "turno_id": "N09-r1-a564c1", "tipo": "herramienta", "nombre": "buscar_politicas", "alias": false, "latencia_s": 0.346}
+{"ts": "2026-12-02T00:33:50.990", "turno_id": "N09-r1-a564c1", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:33:50.990", "turno_id": "N09-r1-a564c1", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:33:54.241", "turno_id": "N09-r1-a564c1", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:33:54.241", "turno_id": "N09-r1-a564c1", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:33:55.597", "turno_id": "N09-r1-a564c1", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:33:55.598", "turno_id": "N09-r1-a564c1", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:33:55.599", "turno_id": "N09-r1-a564c1", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 4.884, "tokens_in": 1301, "tokens_out": 72, "decision": "evalua_vuelo_adelantado"}
+{"ts": "2026-12-02T00:33:55.604", "turno_id": "N09-r1-a564c1", "tipo": "herramienta", "nombre": "evaluar_vuelo_adelantado", "alias": false, "latencia_s": 0.0}
+{"ts": "2026-12-02T00:33:55.604", "turno_id": "N09-r1-a564c1", "tipo": "herramienta", "nombre": "evaluar_vuelo_adelantado", "alias": true, "latencia_s": 0.002}
+{"ts": "2026-12-02T00:33:55.747", "turno_id": "N09-r1-a564c1", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:33:55.747", "turno_id": "N09-r1-a564c1", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:34:00.229", "turno_id": "N09-r1-a564c1", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:34:00.229", "turno_id": "N09-r1-a564c1", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:34:00.230", "turno_id": "N09-r1-a564c1", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 4.624, "tokens_in": 1450, "tokens_out": 123, "decision": "registrar_caso"}
+{"ts": "2026-12-02T00:34:00.244", "turno_id": "N09-r1-a564c1", "tipo": "herramienta", "nombre": "registrar_caso", "alias": false, "latencia_s": 0.011}
+{"ts": "2026-12-02T00:34:00.389", "turno_id": "N09-r1-a564c1", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:34:00.389", "turno_id": "N09-r1-a564c1", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:34:12.063", "turno_id": "N09-r1-a564c1", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:34:12.063", "turno_id": "N09-r1-a564c1", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:34:12.064", "turno_id": "N09-r1-a564c1", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 11.817, "tokens_in": 1550, "tokens_out": 116, "decision": "buscar_politicas"}
+{"ts": "2026-12-02T00:34:12.392", "turno_id": "N09-r1-a564c1", "tipo": "herramienta", "nombre": "buscar_politicas", "alias": false, "latencia_s": 0.325}
+{"ts": "2026-12-02T00:34:12.651", "turno_id": "N09-r1-a564c1", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:34:12.651", "turno_id": "N09-r1-a564c1", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:34:22.847", "turno_id": "N09-r1-a564c1", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:34:22.847", "turno_id": "N09-r1-a564c1", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:34:26.015", "turno_id": "N09-r1-a564c1", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:34:26.015", "turno_id": "N09-r1-a564c1", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:34:26.017", "turno_id": "N09-r1-a564c1", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 13.622, "tokens_in": 1746, "tokens_out": 958, "decision": "respuesta_final"}
+{"ts": "2026-12-02T00:34:28.379", "turno_id": "N09-r1-28f4ad", "tipo": "herramienta", "nombre": "consultar_reserva", "alias": false, "latencia_s": 0.001}
+{"ts": "2026-12-02T00:34:28.384", "turno_id": "N09-r1-28f4ad", "tipo": "herramienta", "nombre": "recordar_historial", "alias": false, "latencia_s": 0.001}
+{"ts": "2026-12-02T00:34:29.049", "turno_id": "N09-r1-28f4ad", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:34:29.049", "turno_id": "N09-r1-28f4ad", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:34:29.052", "turno_id": "N09-r1-28f4ad", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 0.665, "tokens_in": 1009, "tokens_out": 90, "decision": "buscar_politicas"}
+{"ts": "2026-12-02T00:34:29.382", "turno_id": "N09-r1-28f4ad", "tipo": "herramienta", "nombre": "buscar_politicas", "alias": false, "latencia_s": 0.326}
+{"ts": "2026-12-02T00:34:29.506", "turno_id": "N09-r1-28f4ad", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:34:29.506", "turno_id": "N09-r1-28f4ad", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:34:38.076", "turno_id": "N09-r1-28f4ad", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:34:38.076", "turno_id": "N09-r1-28f4ad", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:34:38.078", "turno_id": "N09-r1-28f4ad", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 8.693, "tokens_in": 1301, "tokens_out": 94, "decision": "evalua_vuelo_adelantado"}
+{"ts": "2026-12-02T00:34:38.082", "turno_id": "N09-r1-28f4ad", "tipo": "herramienta", "nombre": "evaluar_vuelo_adelantado", "alias": false, "latencia_s": 0.0}
+{"ts": "2026-12-02T00:34:38.082", "turno_id": "N09-r1-28f4ad", "tipo": "herramienta", "nombre": "evaluar_vuelo_adelantado", "alias": true, "latencia_s": 0.002}
+{"ts": "2026-12-02T00:34:38.333", "turno_id": "N09-r1-28f4ad", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:34:38.334", "turno_id": "N09-r1-28f4ad", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:34:46.473", "turno_id": "N09-r1-28f4ad", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:34:46.473", "turno_id": "N09-r1-28f4ad", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:34:48.910", "turno_id": "N09-r1-28f4ad", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:34:48.910", "turno_id": "N09-r1-28f4ad", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:34:48.912", "turno_id": "N09-r1-28f4ad", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 10.827, "tokens_in": 1450, "tokens_out": 100, "decision": "buscar_politicas"}
+{"ts": "2026-12-02T00:34:49.235", "turno_id": "N09-r1-28f4ad", "tipo": "herramienta", "nombre": "buscar_politicas", "alias": false, "latencia_s": 0.32}
+{"ts": "2026-12-02T00:34:49.368", "turno_id": "N09-r1-28f4ad", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:34:49.368", "turno_id": "N09-r1-28f4ad", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:34:59.524", "turno_id": "N09-r1-28f4ad", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:34:59.524", "turno_id": "N09-r1-28f4ad", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:34:59.525", "turno_id": "N09-r1-28f4ad", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 10.287, "tokens_in": 1647, "tokens_out": 270, "decision": "registrar_caso"}
+{"ts": "2026-12-02T00:34:59.539", "turno_id": "N09-r1-28f4ad", "tipo": "herramienta", "nombre": "registrar_caso", "alias": false, "latencia_s": 0.011}
+{"ts": "2026-12-02T00:34:59.685", "turno_id": "N09-r1-28f4ad", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:34:59.686", "turno_id": "N09-r1-28f4ad", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:35:14.154", "turno_id": "N09-r1-28f4ad", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:35:14.154", "turno_id": "N09-r1-28f4ad", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:35:14.155", "turno_id": "N09-r1-28f4ad", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 14.613, "tokens_in": 1758, "tokens_out": 578, "decision": "respuesta_final"}
+{"ts": "2026-12-02T00:35:14.158", "turno_id": "N09-r1-28f4ad", "tipo": "mejora", "nombre": "paso_determinista", "detalle": "consultar_reserva"}
+{"ts": "2026-12-02T00:35:14.158", "turno_id": "N09-r1-28f4ad", "tipo": "mejora", "nombre": "paso_determinista", "detalle": "recordar_historial"}
+{"ts": "2026-12-02T00:35:16.629", "turno_id": "N10-r1-8902cf", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:35:16.629", "turno_id": "N10-r1-8902cf", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:35:23.320", "turno_id": "N10-r1-8902cf", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:35:23.321", "turno_id": "N10-r1-8902cf", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:35:23.322", "turno_id": "N10-r1-8902cf", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 6.82, "tokens_in": 799, "tokens_out": 100, "decision": "consultar_reserva"}
+{"ts": "2026-12-02T00:35:23.325", "turno_id": "N10-r1-8902cf", "tipo": "herramienta", "nombre": "consultar_reserva", "alias": false, "latencia_s": 0.001}
+{"ts": "2026-12-02T00:35:23.445", "turno_id": "N10-r1-8902cf", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:35:23.445", "turno_id": "N10-r1-8902cf", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:35:27.573", "turno_id": "N10-r1-8902cf", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:35:27.574", "turno_id": "N10-r1-8902cf", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:35:28.907", "turno_id": "N10-r1-8902cf", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:35:28.908", "turno_id": "N10-r1-8902cf", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:35:28.909", "turno_id": "N10-r1-8902cf", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 5.582, "tokens_in": 893, "tokens_out": 73, "decision": "buscar_politicas"}
+{"ts": "2026-12-02T00:35:29.228", "turno_id": "N10-r1-8902cf", "tipo": "herramienta", "nombre": "buscar_politicas", "alias": false, "latencia_s": 0.315}
+{"ts": "2026-12-02T00:35:29.353", "turno_id": "N10-r1-8902cf", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:35:29.353", "turno_id": "N10-r1-8902cf", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:35:31.784", "turno_id": "N10-r1-8902cf", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:35:31.784", "turno_id": "N10-r1-8902cf", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:35:31.786", "turno_id": "N10-r1-8902cf", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 2.555, "tokens_in": 1092, "tokens_out": 491, "decision": "respuesta_final"}
+{"ts": "2026-12-02T00:35:34.140", "turno_id": "N10-r1-12c95c", "tipo": "herramienta", "nombre": "consultar_reserva", "alias": false, "latencia_s": 0.001}
+{"ts": "2026-12-02T00:35:34.146", "turno_id": "N10-r1-12c95c", "tipo": "herramienta", "nombre": "recordar_historial", "alias": false, "latencia_s": 0.001}
+{"ts": "2026-12-02T00:35:34.274", "turno_id": "N10-r1-12c95c", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:35:34.274", "turno_id": "N10-r1-12c95c", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:35:39.872", "turno_id": "N10-r1-12c95c", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:35:39.872", "turno_id": "N10-r1-12c95c", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:35:39.874", "turno_id": "N10-r1-12c95c", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 5.725, "tokens_in": 964, "tokens_out": 63, "decision": "buscar_politicas"}
+{"ts": "2026-12-02T00:35:40.185", "turno_id": "N10-r1-12c95c", "tipo": "herramienta", "nombre": "buscar_politicas", "alias": false, "latencia_s": 0.309}
+{"ts": "2026-12-02T00:35:40.315", "turno_id": "N10-r1-12c95c", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:35:40.316", "turno_id": "N10-r1-12c95c", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:35:47.748", "turno_id": "N10-r1-12c95c", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:35:47.748", "turno_id": "N10-r1-12c95c", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:35:47.749", "turno_id": "N10-r1-12c95c", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 7.56, "tokens_in": 1169, "tokens_out": 525, "decision": "respuesta_final"}
+{"ts": "2026-12-02T00:35:47.876", "turno_id": "N10-r1-12c95c", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:35:47.877", "turno_id": "N10-r1-12c95c", "tipo": "http", "nombre": "api.groq.com", "estado": 429}
+{"ts": "2026-12-02T00:35:56.652", "turno_id": "N10-r1-12c95c", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:35:56.652", "turno_id": "N10-r1-12c95c", "tipo": "http", "nombre": "api.groq.com", "estado": 200}
+{"ts": "2026-12-02T00:35:56.654", "turno_id": "N10-r1-12c95c", "tipo": "llm", "nombre": "openai/gpt-oss-120b", "latencia_s": 8.903, "tokens_in": 1504, "tokens_out": 254, "decision": "respuesta_final"}
+{"ts": "2026-12-02T00:35:56.657", "turno_id": "N10-r1-12c95c", "tipo": "mejora", "nombre": "paso_determinista", "detalle": "consultar_reserva"}
+{"ts": "2026-12-02T00:35:56.657", "turno_id": "N10-r1-12c95c", "tipo": "mejora", "nombre": "paso_determinista", "detalle": "recordar_historial"}
+{"ts": "2026-12-02T00:35:56.657", "turno_id": "N10-r1-12c95c", "tipo": "mejora", "nombre": "cifra_corregida", "detalle": "23 kg"}
