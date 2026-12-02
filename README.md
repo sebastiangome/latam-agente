@@ -131,7 +131,7 @@ La regla de vuelo adelantado está en código porque en el EP1 el LLM respondió
 
 ## 6. Ejecución
 
-**Google Colab (recomendado):** abrir el notebook con el badge, crear los Secrets `LLM_API_KEY` ([Groq](https://console.groq.com/keys)) y `GOOGLE_API_KEY` ([Gemini](https://aistudio.google.com/apikey)) con *Notebook access* activado, y `Entorno de ejecución → Ejecutar todas`.
+**Google Colab (recomendado):** abrir el notebook con el badge, crear los Secrets `LLM_API_KEY` (la clave de OpenRouter entregada por el curso, `sk-or-...`, o una de [Groq](https://console.groq.com/keys), `gsk_...`; el notebook detecta el proveedor) y `GOOGLE_API_KEY` ([Gemini](https://aistudio.google.com/apikey)) con *Notebook access* activado, y `Entorno de ejecución → Ejecutar todas`.
 
 **Local:**
 ```bash

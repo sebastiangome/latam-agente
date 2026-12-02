@@ -294,7 +294,7 @@ with tab_err:
     with c1, st.container(border=True):
         if not http.empty:
             h = http.assign(estado=http["estado"].astype(int).astype(str)).groupby(["nombre", "estado"]).size().reset_index(name="n")
-            h["servicio"] = h["nombre"].replace({"api.groq.com": "Groq (LLM)",
+            h["servicio"] = h["nombre"].replace({"api.groq.com": "Groq (LLM)", "openrouter.ai": "OpenRouter (LLM)",
                                                  "generativelanguage.googleapis.com": "Gemini (embeddings)"})
             fig = px.bar(h, x="n", y="servicio", color="estado", orientation="h", barmode="stack",
                          color_discrete_map={"200": AZUL, "429": NARANJA}, labels={"n": "requests", "servicio": ""},
